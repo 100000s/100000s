@@ -17,7 +17,7 @@ The Genesis app will allow anyone to
 
 The smartphone app will be downloadable to Android or iOS from any Pi or PC validator node. Anyone with a Raspberry Pi or old laptop/desktop with a minimum 128 GB SSD can run a validator node, earning a bigger share of tokens. The app will show balance information, allow shopping, selling, getting or redeeming digital or physical Genesis Tokens, and reporting issues and bugs. It will be overlaid on a live interactive map by default, and allow functionality with AI and immersive 3D/AR/VR platforms.
 
-The Genesis blockchain is the framework for digital value exchange with a built-in escrow and arbitration mechanism that ensures that buyers get the product or service that they ordered, as advertised. The Genesis wallet also includes an integrated soul-bound token (SBT) mechanism that allows buyers, sellers, and other participants to selectively reveal their identity, history, or credentials (via zero-knowledge proofs), ranging from citizenship or residency to training and expertise or employment, medical history, and property titles. Any U.S. citizen or resident with a soul-bound identity can also claim up to 100 Genesis tokens until January 1, 2027, without cost or obligation.
+The Genesis blockchain is the framework for digital value exchange with a built-in escrow and arbitration mechanism that ensures that buyers get the product or service that they ordered, as advertised. The Genesis wallet also includes an integrated soul-bound token (SBT) mechanism that allows buyers, sellers, and other participants to selectively reveal their identity, history, or credentials (via zero-knowledge proofs), ranging from citizenship or residency to training and expertise or employment, medical history, and property titles. Any U.S. citizen or resident with a soul-bound identity can also claim up to 100 Genesis tokens until July 1, 2027, without cost or obligation.
 
 Digital GenesisTokens will be exchangeable for other ERC-20-compatible tokens on a typical exchange, and will not incur transaction or use fees. 
 
@@ -42,11 +42,11 @@ Each physical note's dynamic QR will contain real-time detailed metadata:
 - Last known condition score
 - Note hash (lightweight hash of any other noteworthy information about it)
 
-Unlike Bitcoin, which apportions new coins to owners of competing "farms" packed with expensive energy-consuming mining rigs capable of performing difficult mathematical calculations (PoW, "proof of work"), or Ethereum, which apportions new coins to stakeholders based on the massiveness of their holdings (PoS, "proof of stake"), Genesis tokens are minted on demand in limited amounts for free (PoE, "proof of existence"). Genesis utilizes a universal citizen/resident airdrop, accompanied by a UBI (universal basic income) framework for residents of tax-friendly states.
+Unlike Bitcoin, which apportions new coins to owners of competing "farms" packed with expensive energy-consuming mining rigs capable of performing difficult numerical calculations (PoW, "proof of work"), or Ethereum, which apportions new coins to stakeholders based on the massiveness of their holdings (PoS, "proof of stake"), Genesis tokens are minted on demand in limited amounts for free (PoE, "proof of existence"). Genesis utilizes a universal citizen/resident airdrop, accompanied by a UBI (universal basic income) framework for residents of tax-friendly states.
 
 ## Issuance and inflation
 
-New tokens are minted on demand by `GenesisIssuance` for eligible citizen/resident claims and by the integrated `WorkerSplit` for prior-epoch activity. Inflation is targeted below a 1% average mint rate: the `WorkerSplit` component is 0.5% of measured active transaction volume, while citizen/resident issuance follows its separate immutable budget-adjustment formula, capped at 0.5% based on withdrawals from the prior day and month. Both mints also have an allowance for an increased token exchange value.
+New tokens are minted on demand by `GenesisIssuance` for eligible citizen/resident claims and by the integrated `WorkerSplit` for prior-epoch participation. Inflation is targeted below a 1% monthly mint rate: the `WorkerSplit` component is 0.5% of measured active transaction volume, while citizen/resident issuance follows its separate immutable budget-adjustment formula, capped at 0.5% based on withdrawals from the prior day and month. Both mints also have an allowance for an increased token exchange value.
 
 `WorkerSplit` is derived from circulating digital GenesisTokens, current purchase escrow value, and cumulative circulating note value. Its pool is split as follows:
 
@@ -68,7 +68,7 @@ Inactivity rolls over to the next monthly epoch, and arbitrator awards are distr
 
 ## Budget and citizenship issuance
 
-The available balance for all citizens will initially be 100 (50 federal-derived and 50 state-derived), and will be adjusted annually from official federal and state fiscal data in accordance with an official ALFRED data feed. Beginning January 1, 2027, the prior year's available balance (not factoring individual withdrawals or deposits) is multiplied by the prescribed ratio of the relevant fiscal-year receipts (total fiscal-year receipts from three prior years divided by those of the succeeding year). Citizen/resident GenesisIssuance rules are immutable and cannot be changed by a GIP.
+The available balance for all citizens will initially be 100 (50 federal-derived and 50 state-derived), and will be adjusted annually from official federal and state fiscal data in accordance with an official ALFRED data feed. Beginning July 1st, 2027, and thereafter every succeeding January 1st, the prior year's available balance (not factoring individual withdrawals or deposits) is multiplied by the prescribed ratio of the relevant fiscal-year receipts (total fiscal-year receipts from three prior years divided by those of the succeeding year). Citizen/resident GenesisIssuance rules are immutable and cannot be changed by a GIP.
 
 ## Governance and GIPs
 
